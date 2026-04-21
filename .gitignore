@@ -1,0 +1,43 @@
+# ========================
+# Node / npm
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# NestJS / Backend
+# ========================
+backend/dist/
+backend/.env
+
+# ========================
+# Vite / Frontend
+# ========================
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# ========================
+# Carpeta npm global accidental
+# (generada al instalar nest-cli con la ruta mal resuelta)
+# ========================
+UsersdanbeAppDataRoamingnpm/
+
+# ========================
+# Editor / IDE
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db

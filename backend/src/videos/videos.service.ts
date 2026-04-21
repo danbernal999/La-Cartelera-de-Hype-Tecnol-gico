@@ -58,6 +58,7 @@ export class VideosService {
         author: item.snippet.channelTitle,
         thumbnail: item.snippet.thumbnails.high.url,
         publishedAt: this.getRelativeTime(item.snippet.publishedAt),
+        rawDate: item.snippet.publishedAt,
         hype: this.calculateHype(item.snippet.title, likes, comments, views),
       };
     });

@@ -31,7 +31,8 @@ function App() {
   });
 
   useEffect(() => {
-    fetch('http://localhost:3001/api/videos')
+    const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
+    fetch(`${apiUrl}/videos`)
       .then((res) => {
         if (!res.ok) throw new Error('Error al obtener los videos');
         return res.json();
@@ -181,7 +182,7 @@ function App() {
             <span className="error-icon">⚠️</span>
             <h2>No se pudo cargar la cartelera</h2>
             <p>{error}</p>
-            <p className="error-hint">Asegúrate de que el backend está corriendo en <code>http://localhost:3001</code></p>
+            <p className="error-hint">Asegúrate de que el backend está corriendo. (API: <code>{import.meta.env.VITE_API_URL || 'http://localhost:3001/api'}</code>)</p>
           </div>
         )}
 
@@ -220,6 +221,7 @@ function App() {
 
       <footer className="footer">
         <p>Datos simulados · API NestJS · UI React + Vite</p>
+        <p>By: Daniel Bernal © 2026</p>
       </footer>
     </div>
   );

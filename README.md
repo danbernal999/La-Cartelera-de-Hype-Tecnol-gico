@@ -8,9 +8,13 @@ Aplicación fullstack que procesa datos simulados de YouTube y los presenta en u
 - **Frontend:** React + Vite
 
 ## 📁 Estructura
-hype-board/
+LaCarteleraDeHypeTecnologico/
 ├── backend/   → API REST con NestJS
-└── frontend/  → Interfaz con React
+├── frontend/  → Interfaz con React
+├── .gitignore/ → Archivo que ignora archivos y carpetas
+├── Decisiones.md → Archivo que contiene las decisiones tomadas durante el desarrollo
+├── README.md → Archivo que describe el proyecto
+
 
 ## 🚀 Cómo correr el proyecto
 
